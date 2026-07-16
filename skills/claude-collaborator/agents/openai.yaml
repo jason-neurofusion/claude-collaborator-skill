@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Collaborator"
+  short_description: "Get an isolated second opinion from Claude CLI"
+  default_prompt: "Use $claude-collaborator to independently review this result with Claude."
